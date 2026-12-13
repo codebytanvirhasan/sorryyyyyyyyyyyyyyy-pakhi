@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>সরি 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p1:#ffd6e8;--p2:#ff8fbf;--p3:#e83e8c;--ink:#6b1d44}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Hind Siliguri',system-ui,sans-serif;background:linear-gradient(160deg,#ffe3f0,#ffc2de 60%,#ff9fcb);color:var(--ink)}
+#rain{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#rain span{position:absolute;top:-12%;font-weight:700;color:var(--p3);opacity:.35;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(125dvh)}}
+.screen{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:max(14px,env(safe-area-inset-top)) 16px max(14px,env(safe-area-inset-bottom));text-align:center}
+.screen.on{display:flex;animation:in .5s ease}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.card{background:rgba(255,255,255,.85);backdrop-filter:blur(6px);border-radius:22px;padding:16px;width:100%;max-width:420px;box-shadow:0 10px 30px rgba(232,62,140,.25)}
+h2{margin:0 0 10px;font-size:1.15rem;line-height:1.4}
+.row{display:flex;gap:10px;justify-content:center;align-items:center}
+button{font-family:inherit;font-weight:700;font-size:1rem;border:0;border-radius:999px;padding:12px 22px;color:#fff;background:linear-gradient(135deg,var(--p2),var(--p3));box-shadow:0 6px 16px rgba(232,62,140,.4);cursor:pointer}
+.ghost{background:#fff;color:var(--p3);box-shadow:0 4px 12px rgba(0,0,0,.12)}
+#slider{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-bottom:6px}
+#slider img{height:30dvh;max-height:240px;border-radius:12px;scroll-snap-align:center;box-shadow:0 4px 12px rgba(0,0,0,.2);background:#fff;transform:rotate(-1.5deg)}
+#slider img:nth-child(even){transform:rotate(1.5deg)}
+.two{display:flex;gap:6px;justify-content:center;margin-bottom:10px}
+.two figure{margin:0;flex:1}.two img{width:100%;max-height:30dvh;object-fit:contain;border:5px solid #fff;border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.2);background:#fff}
+.two figcaption{font-size:.85rem;margin-top:4px;font-weight:600}
+.small{font-size:.95rem;line-height:1.55;margin:0 0 12px}
+#btnrow{min-height:70px}
+#sorry .card{position:relative;padding:12px 14px;display:flex;flex-direction:column}
+.top{display:flex;gap:10px;align-items:flex-start}
+.me{position:relative;width:34%;flex:none;line-height:0}.me img{width:100%;max-height:30dvh;object-fit:contain;object-position:bottom;filter:drop-shadow(0 3px 5px rgba(0,0,0,.25))}.tag{position:absolute;left:-2%;right:-2%;bottom:-4px;line-height:1.2;padding:9px 0;text-align:center;font-weight:700;font-size:1.05rem;color:#fff;background:linear-gradient(135deg,#ff8fbf,#e83e8c);border:3px solid #fff;border-radius:12px;box-shadow:0 4px 10px rgba(232,62,140,.5)}
+.top p{margin:0;font-size:clamp(.74rem,2.5dvh,.92rem);line-height:1.5;text-align:left}
+.top p b{display:block;margin-bottom:4px;color:var(--p3)}
+.fl{position:fixed;font-size:1.4rem;pointer-events:none;animation:up 3s forwards}
+@keyframes up{to{transform:translateY(-60dvh);opacity:0}}
+</style></head><body>
+<div id="rain"></div>
+
+<!-- 1 -->
+<section class="screen on" id="s1"><div class="card">
+<h2>💗 এগুলো তোমার কিছু মুড, যেগুলো তুমি আমাকে দিয়েছিলে 💗</h2>
+<div id="slider">
+<img src="img/happy.png" alt="happy"><img src="img/confused.png" alt="confused"><img src="img/sad.png" alt="sad"><img src="img/sleepy.png" alt="sleepy"><img src="img/smart.png" alt="smartest"><img src="img/angry.png" alt="angry">
+</div>
+<button id="b1">তো আমি কী করতে পারি? 😠</button></div></section>
+
+<!-- 2 -->
+<section class="screen" id="s2"><div class="card">
+<div class="two"><figure><img src="img/sad.png" alt=""><figcaption>কষ্ট পাওয়া 😢</figcaption></figure><figure><img src="img/angry.png" alt=""><figcaption>রাগ করা 😠</figcaption></figure></div>
+<p class="small">আমি জানি তোমার মুড এখন এই দুটোর কম্বিনেশন হয়ে আছে। যেকোনো একটা থাকলে না হয় মানিয়ে নেওয়া যায়, কিন্তু এই দুটোর কম্বিনেশন হলে তা খুবই ভয়াবহ হয়! 😅</p>
+<h2>এখন আমি কি একটা কথা বলতে পারি?</h2>
+<div class="row" id="btnrow"><button id="yes1">হ্যাঁ</button><button id="no1" class="ghost">না</button></div>
+</div></section>
+
+<!-- 3 -->
+<section class="screen" id="s3"><div class="card" id="sorry">
+<div class="top"><div class="me"><img src="img/me.png" alt=""><span class="tag">সরি</span></div>
+<p><b>শুরুতেই বলতে চাই, আমি আমার কাজটির কারণে অত্যন্ত অনুতপ্ত।</b>
+আমি বুঝতে পারছি, আমার ভুলের কারণে তুমি অনেক কষ্ট পেয়েছ এবং রাগ করেছ। তোমাকে কষ্ট দেওয়ার কোনো ইচ্ছাই আমার ছিল না। তুমি আমার জীবনের সবচেয়ে গুরুত্বপূর্ণ মানুষ, আর তোমার মন খারাপ হলে আমারও কিছু ভালো লাগে না। আমি আমার ভুল স্বীকার করছি, এবং কথা দিচ্ছি ভবিষ্যতে আরও সতর্ক থাকব। অনুগ্রহ করে আমাকে একটা সুযোগ দাও। আমি তোমার ভালোবাসা আর বিশ্বাস হারাতে চাই না। 🌹</p></div>
+<div class="row" id="btnrow2" style="margin-top:12px;min-height:64px"><button id="yes2">মাফ করে দিলাম 💖</button><button id="no2" class="ghost">মাফ করতে পারবো না</button></div>
+</div></section>
+
+<script>
+const $=id=>document.getElementById(id);
+// falling সরি
+const rain=$('rain'),cols=['#e83e8c','#ff6fa8','#c2185b','#ff9fcb'];
+for(let i=0;i<38;i++){const s=document.createElement('span');s.textContent='সরি';
+s.style.left=Math.random()*92+'%';s.style.fontSize=(16+Math.random()*26)+'px';
+s.style.color=cols[i%4];s.style.animationDuration=(5+Math.random()*7)+'s';
+s.style.animationDelay=(-Math.random()*12)+'s';rain.appendChild(s)}
+const show=id=>{document.querySelectorAll('.screen').forEach(e=>e.classList.remove('on'));$(id).classList.add('on')};
+$('b1').onclick=()=>show('s2');
+
+// yes/no mechanic
+function game(yesId,noId,limit,shrink,after){
+ const y=$(yesId),n=$(noId);let c=0,spacer=null;
+ y.style.transition=n.style.transition='all .25s';
+ n.onclick=e=>{
+  c++;
+  if(c>=limit){n.remove();spacer&&spacer.remove();y.style.transform='scale('+(1+.12*limit)+')';return}
+  if(!spacer){const r=n.getBoundingClientRect();spacer=document.createElement('span');spacer.style.cssText='display:inline-block;width:'+r.width+'px;height:1px';n.parentNode.appendChild(spacer);n.style.position="fixed";n.style.zIndex=9}
+  const sc=1-c*(shrink/limit);n.style.transform='scale('+sc+')';
+  const w=n.offsetWidth*sc,h=n.offsetHeight*sc;
+  n.style.left=Math.max(6,Math.random()*(innerWidth-w-12))+'px';
+  n.style.top=Math.max(6,Math.random()*(innerHeight-h-12))+'px';
+  y.style.transform='scale('+(1+.12*c)+')';y.style.margin='0 '+(c*6)+'px';
+ };
+ y.onclick=after;
+}
+game('yes1','no1',6,.9,()=>show('s3'));
+game('yes2','no2',5,.9,()=>{
+ for(let i=0;i<14;i++){const f=document.createElement('div');f.className='fl';f.textContent=['💖','🌹','💗'][i%3];
+ f.style.left=Math.random()*90+'%';f.style.top=(60+Math.random()*35)+'%';document.body.appendChild(f)}
+ const m='এইবারের মতো মাফ করে দিলাম, এরপর আর এমন হলে কোনোভাবে মাফ করবো না। 😒';
+ setTimeout(()=>location.href='https://wa.me/8801858182562?text='+encodeURIComponent(m),700);
+});
+</script></body></html>
